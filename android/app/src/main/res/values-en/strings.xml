@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="widget_title">Today\'s tasks</string>
+    <string name="widget_empty">No tasks today ✨\nTap to open Life Journey and add steps to your stages</string>
+    <string name="widget_open">Open Life Journey →</string>
+    <string name="widget_check">Done</string>
+    <string name="widget_desc">Track your daily Life Journey tasks and tick them off from your home screen</string>
+    <string name="diary_widget_title">My diary</string>
+    <string name="diary_widget_sub">One line is enough</string>
+    <string name="diary_widget_write">⌨️  Type</string>
+    <string name="diary_widget_hand">✍️  Handwrite</string>
+    <string name="diary_widget_desc">Write a note by keyboard or by hand from your home screen, and it goes straight to your Life Journey diary</string>
+</resources>
